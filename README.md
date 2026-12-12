@@ -4,8 +4,8 @@
                    | B.S. Business Analytics & Info. Management | Purdue University | 2028 |
 </h3>
 
-- 🔭 I’m currently working on **Ballon D'or Selector Application**
-
+- 🔭 I’m currently working on **Ballon D'or Selector Application (no link available yet)**
+- 🔭 I'm also working on a **USDA interactive Dashboard (Link: https://udsaanalyticsproject-h8fjzvmebp2gs65r7kw3ht.streamlit.app/)**
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/michaelcavalleri19, www.linkedin.com/in/michaelcavalleri19" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="michaelcavalleri19, www.linkedin.com/in/michaelcavalleri19" height="30" width="40" /></a>
