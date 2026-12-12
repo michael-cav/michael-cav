@@ -1,5 +1,8 @@
 <h1 align="center">Hi 👋, I'm Michael Cavalleri</h1>
-<h3 align="center">Business Analytics & Information Management, Student, Purdue 2028</h3>
+<h3 align="center">| Degree | Institution| Year |
+                   | ------ | ---------- | ---- |
+                   | B.S. Business Analytics & Info. Management | Purdue University | 2028 |
+</h3>
 
 - 🔭 I’m currently working on **Ballon D'or Selector Application**
 
