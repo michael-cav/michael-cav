@@ -1,4 +1,5 @@
 <h1 align="center">Hi 👋, I'm Michael Cavalleri</h1>
+
 | Degree | Institution| Year |
 | ------ | ---------- | ---- |
 | B.S. Business Analytics & Info. Management | Purdue University | 2028 |
