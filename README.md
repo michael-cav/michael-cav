@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Michael Cavalleri</h1>
-<h3 align="center">| Degree | Institution| Year |
-                   | ------ | ---------- | ---- |
-                   | B.S. Business Analytics & Info. Management | Purdue University | 2028 |
-</h3>
+| Degree | Institution| Year |
+| ------ | ---------- | ---- |
+| B.S. Business Analytics & Info. Management | Purdue University | 2028 |
+
 
 - 🔭 I’m currently working on **Ballon D'or Selector Application (no link available yet)**
 - 🔭 I'm also working on a **USDA interactive Dashboard (Link: https://udsaanalyticsproject-h8fjzvmebp2gs65r7kw3ht.streamlit.app/)**
